@@ -1,0 +1,8 @@
+{
+  "name": "app-one",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview": "node preview.js"
+  }
+}

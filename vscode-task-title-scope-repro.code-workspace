@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "name": "tools",
+      "path": "tools",
+    },
+    {
+      "name": "app-one",
+      "path": "app-one",
+    },
+    {
+      "name": "app-two",
+      "path": "app-two",
+    },
+  ],
+  "settings": {
+    "terminal.integrated.tabs.title": "${task}",
+    "terminal.integrated.tabs.description": "${cwd}",
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Example: start preview",
+        "type": "shell",
+        "command": "npm",
+        "args": ["run", "preview"],
+        "options": {
+          "cwd": "${input:appFolder}",
+        },
+        "problemMatcher": [],
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated",
+          "clear": true,
+        },
+      },
+    ],
+    "inputs": [
+      {
+        "id": "appFolder",
+        "type": "pickString",
+        "description": "Select the app folder for the task cwd",
+        "options": ["../app-one", "../app-two"],
+        "default": "../app-one",
+      },
+    ],
+  },
+}
